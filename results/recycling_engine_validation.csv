@@ -1,0 +1,7 @@
+Material,Item,Confidence,Clean,Status,Disposal,Guidance
+plastic,bottle,0.94,True,Recyclable,Recycling Bin,Empty and clean containers.
+plastic,bag,0.92,True,Not Listed,Undetermined,Check the Denton Waste Wizard before disposal.
+glass,jar,0.89,False,Cleaning Required,Undetermined,Clean the item before recycling or consult local guidelines.
+metal,aluminum can,0.45,True,Low Confidence,Undetermined,Retake the photo or confirm the material.
+paper,newspaper,0.91,True,Recyclable,Recycling Bin,Keep paper clean and dry.
+cardboard,cardboard box,0.96,True,Recyclable,Recycling Bin,Flatten boxes before recycling.

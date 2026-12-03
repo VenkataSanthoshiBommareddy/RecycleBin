@@ -1,0 +1,17 @@
+supercategory,id,name,mapped_class
+Aluminium foil,0,Aluminium foil,metal
+Bottle,4,Other plastic bottle,plastic
+Bottle,5,Clear plastic bottle,plastic
+Bottle,6,Glass bottle,glass
+Bottle cap,7,Plastic bottle cap,plastic
+Bottle cap,8,Metal bottle cap,metal
+Broken glass,9,Broken glass,glass
+Can,10,Food Can,metal
+Can,12,Drink can,metal
+Carton,13,Toilet tube,cardboard
+Carton,17,Corrugated carton,cardboard
+Carton,19,Pizza box,cardboard
+Cup,21,Disposable plastic cup,plastic
+Paper,30,Magazine paper,paper
+Paper,33,Normal paper,paper
+Cigarette,59,Cigarette,trash

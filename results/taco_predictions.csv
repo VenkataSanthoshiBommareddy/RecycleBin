@@ -1,0 +1,628 @@
+Model,Image,Actual,Predicted,Confidence,Correct
+Baseline CNN,batch_1/000006.jpg,glass,metal,0.9054892,False
+Baseline CNN,batch_1/000026.jpg,metal,metal,0.95022017,True
+Baseline CNN,batch_1/000005.jpg,plastic,paper,0.9371203,False
+Baseline CNN,batch_1/000056.jpg,plastic,cardboard,0.9635779,False
+Baseline CNN,batch_1/000011.jpg,metal,metal,0.99177825,True
+Baseline CNN,batch_1/000027.jpg,metal,metal,0.9912401,True
+Baseline CNN,batch_1/000030.jpg,metal,paper,0.8894512,False
+Baseline CNN,batch_1/000031.jpg,metal,paper,0.9555771,False
+Baseline CNN,batch_1/000000.jpg,plastic,paper,0.94201386,False
+Baseline CNN,batch_1/000013.jpg,glass,metal,0.8739932,False
+Baseline CNN,batch_1/000016.jpg,glass,paper,0.89067745,False
+Baseline CNN,batch_1/000017.jpg,glass,paper,0.967775,False
+Baseline CNN,batch_1/000029.jpg,metal,paper,0.88205194,False
+Baseline CNN,batch_1/000069.JPG,metal,paper,0.6747507,False
+Baseline CNN,batch_1/000070.JPG,metal,paper,0.9270197,False
+Baseline CNN,batch_1/000073.JPG,metal,paper,0.95012766,False
+Baseline CNN,batch_1/000122.JPG,metal,paper,0.99292856,False
+Baseline CNN,batch_1/000004.jpg,metal,paper,0.9732059,False
+Baseline CNN,batch_10/000000.jpg,plastic,paper,0.9892559,False
+Baseline CNN,batch_10/000012.jpg,plastic,paper,0.986761,False
+Baseline CNN,batch_10/000018.jpg,metal,paper,0.99562126,False
+Baseline CNN,batch_10/000019.jpg,paper,paper,0.9541141,True
+Baseline CNN,batch_10/000023.jpg,plastic,trash,0.41864225,False
+Baseline CNN,batch_10/000025.jpg,metal,paper,0.9591637,False
+Baseline CNN,batch_10/000030.jpg,cardboard,paper,0.7032529,False
+Baseline CNN,batch_10/000039.jpg,plastic,paper,0.98386765,False
+Baseline CNN,batch_10/000045.jpg,plastic,paper,0.99370265,False
+Baseline CNN,batch_10/000061.jpg,metal,paper,0.9083844,False
+Baseline CNN,batch_10/000064.jpg,trash,paper,0.99398404,False
+Baseline CNN,batch_11/000021.jpg,plastic,paper,0.83691096,False
+Baseline CNN,batch_11/000023.jpg,plastic,metal,0.7295993,False
+Baseline CNN,batch_11/000024.jpg,plastic,metal,0.9277929,False
+Baseline CNN,batch_11/000034.jpg,plastic,paper,0.4487786,False
+Baseline CNN,batch_11/000036.jpg,plastic,cardboard,0.39215967,False
+Baseline CNN,batch_11/000037.jpg,paper,metal,0.8197862,False
+Baseline CNN,batch_11/000041.jpg,metal,paper,0.867397,False
+Baseline CNN,batch_11/000057.jpg,plastic,paper,0.98476404,False
+Baseline CNN,batch_11/000085.jpg,plastic,paper,0.31039825,False
+Baseline CNN,batch_11/000091.jpg,trash,paper,0.5582146,False
+Baseline CNN,batch_11/000093.jpg,plastic,trash,0.4013732,False
+Baseline CNN,batch_12/000002.jpg,plastic,paper,0.966499,False
+Baseline CNN,batch_12/000003.jpg,trash,paper,0.9772051,False
+Baseline CNN,batch_12/000006.jpg,plastic,paper,0.5655423,False
+Baseline CNN,batch_12/000008.jpg,metal,paper,0.54881364,False
+Baseline CNN,batch_12/000012.jpg,plastic,paper,0.85372883,False
+Baseline CNN,batch_12/000014.jpg,plastic,paper,0.9952709,False
+Baseline CNN,batch_12/000018.jpg,metal,paper,0.7529387,False
+Baseline CNN,batch_12/000022.jpg,plastic,paper,0.55101204,False
+Baseline CNN,batch_12/000042.jpg,plastic,paper,0.5341395,False
+Baseline CNN,batch_12/000044.jpg,metal,paper,0.9438526,False
+Baseline CNN,batch_12/000045.jpg,plastic,paper,0.5798741,False
+Baseline CNN,batch_12/000052.jpg,plastic,cardboard,0.9724014,False
+Baseline CNN,batch_12/000053.jpg,metal,metal,0.97613055,True
+Baseline CNN,batch_12/000054.jpg,plastic,paper,0.91161835,False
+Baseline CNN,batch_12/000068.jpg,glass,paper,0.9757985,False
+Baseline CNN,batch_12/000072.jpg,plastic,metal,0.77757066,False
+Baseline CNN,batch_12/000076.jpg,metal,paper,0.7016922,False
+Baseline CNN,batch_12/000080.jpg,paper,metal,0.95395446,False
+Baseline CNN,batch_12/000098.jpg,paper,glass,0.77160645,False
+Baseline CNN,batch_13/000012.jpg,plastic,metal,0.51984924,False
+Baseline CNN,batch_13/000017.jpg,plastic,paper,0.57294416,False
+Baseline CNN,batch_13/000033.jpg,metal,metal,0.6241652,True
+Baseline CNN,batch_13/000037.jpg,metal,paper,0.97499675,False
+Baseline CNN,batch_13/000042.jpg,plastic,paper,0.99891484,False
+Baseline CNN,batch_13/000066.jpg,metal,paper,0.96726114,False
+Baseline CNN,batch_13/000067.jpg,glass,paper,0.68381006,False
+Baseline CNN,batch_13/000073.jpg,plastic,cardboard,0.65954494,False
+Baseline CNN,batch_13/000077.jpg,metal,paper,0.98071367,False
+Baseline CNN,batch_13/000079.jpg,metal,paper,0.9805053,False
+Baseline CNN,batch_13/000081.jpg,metal,paper,0.99084294,False
+Baseline CNN,batch_13/000082.jpg,metal,paper,0.98743767,False
+Baseline CNN,batch_13/000086.jpg,plastic,metal,0.9175872,False
+Baseline CNN,batch_13/000088.jpg,metal,paper,0.9926279,False
+Baseline CNN,batch_13/000093.jpg,plastic,paper,0.7790137,False
+Baseline CNN,batch_14/000001.jpg,plastic,paper,0.9888425,False
+Baseline CNN,batch_14/000008.jpg,metal,paper,0.98868084,False
+Baseline CNN,batch_14/000011.jpg,trash,metal,0.84471935,False
+Baseline CNN,batch_14/000024.jpg,metal,paper,0.9312678,False
+Baseline CNN,batch_14/000029.jpg,plastic,paper,0.97346896,False
+Baseline CNN,batch_14/000030.jpg,plastic,paper,0.92540956,False
+Baseline CNN,batch_14/000031.jpg,plastic,metal,0.6560983,False
+Baseline CNN,batch_14/000033.jpg,plastic,paper,0.76154655,False
+Baseline CNN,batch_14/000038.jpg,glass,paper,0.7437864,False
+Baseline CNN,batch_14/000039.jpg,glass,paper,0.9773372,False
+Baseline CNN,batch_14/000040.jpg,metal,paper,0.71962595,False
+Baseline CNN,batch_14/000044.jpg,metal,paper,0.99761057,False
+Baseline CNN,batch_14/000049.jpg,glass,paper,0.99812573,False
+Baseline CNN,batch_14/000051.jpg,plastic,cardboard,0.91941315,False
+Baseline CNN,batch_14/000056.jpg,plastic,paper,0.99888605,False
+Baseline CNN,batch_14/000061.jpg,paper,metal,0.5558296,False
+Baseline CNN,batch_14/000066.jpg,plastic,paper,0.9273488,False
+Baseline CNN,batch_14/000072.jpg,paper,paper,0.99522156,True
+Baseline CNN,batch_14/000075.jpg,metal,paper,0.9800831,False
+Baseline CNN,batch_14/000078.jpg,plastic,paper,0.9797466,False
+Baseline CNN,batch_14/000091.jpg,plastic,paper,0.99951446,False
+Baseline CNN,batch_14/000095.jpg,paper,paper,0.99451303,True
+Baseline CNN,batch_14/000096.jpg,glass,paper,0.99862814,False
+Baseline CNN,batch_15/000001.jpg,plastic,paper,0.9853571,False
+Baseline CNN,batch_15/000040.jpg,plastic,metal,0.9580693,False
+Baseline CNN,batch_15/000042.jpg,plastic,paper,0.9981286,False
+Baseline CNN,batch_15/000044.jpg,metal,paper,0.98174,False
+Baseline CNN,batch_15/000050.jpg,glass,paper,0.69900334,False
+Baseline CNN,batch_15/000054.jpg,plastic,paper,0.907069,False
+Baseline CNN,batch_15/000067.jpg,metal,paper,0.99750596,False
+Baseline CNN,batch_15/000068.jpg,metal,paper,0.9989278,False
+Baseline CNN,batch_15/000082.jpg,paper,paper,0.9053411,True
+Baseline CNN,batch_2/000018.JPG,plastic,paper,0.8661812,False
+Baseline CNN,batch_2/000019.JPG,plastic,paper,0.636724,False
+Baseline CNN,batch_2/000040.JPG,plastic,paper,0.9241939,False
+Baseline CNN,batch_2/000046.JPG,metal,metal,0.86027443,True
+Baseline CNN,batch_2/000062.JPG,metal,metal,0.5731936,True
+Baseline CNN,batch_2/000063.JPG,metal,metal,0.5871954,True
+Baseline CNN,batch_2/000064.JPG,paper,metal,0.9999951,False
+Baseline CNN,batch_2/000072.JPG,plastic,paper,0.99464476,False
+Baseline CNN,batch_2/000093.JPG,plastic,paper,0.99871767,False
+Baseline CNN,batch_3/IMG_4977.JPG,metal,paper,0.6199563,False
+Baseline CNN,batch_3/IMG_4998.JPG,metal,paper,0.97467107,False
+Baseline CNN,batch_3/IMG_5042.JPG,glass,paper,0.56654066,False
+Baseline CNN,batch_3/IMG_5043.JPG,plastic,metal,0.28874302,False
+Baseline CNN,batch_3/IMG_5056.JPG,plastic,paper,0.9885026,False
+Baseline CNN,batch_3/IMG_5057.JPG,metal,paper,0.9151339,False
+Baseline CNN,batch_3/IMG_5058.JPG,metal,metal,0.521391,True
+Baseline CNN,batch_3/IMG_4915.JPG,plastic,cardboard,0.36675632,False
+Baseline CNN,batch_3/IMG_4917.JPG,metal,cardboard,0.7330234,False
+Baseline CNN,batch_3/IMG_4926.JPG,metal,paper,0.37961298,False
+Baseline CNN,batch_3/IMG_4963.JPG,plastic,metal,0.49896023,False
+Baseline CNN,batch_3/IMG_4971.JPG,plastic,metal,0.886181,False
+Baseline CNN,batch_4/000000.JPG,plastic,paper,0.8983976,False
+Baseline CNN,batch_4/000003.JPG,plastic,paper,0.94270146,False
+Baseline CNN,batch_4/000013.JPG,plastic,paper,0.99435234,False
+Baseline CNN,batch_4/000023.JPG,plastic,paper,0.8062093,False
+Baseline CNN,batch_4/000039.JPG,plastic,paper,0.8843579,False
+Baseline CNN,batch_4/000040.JPG,plastic,paper,0.963349,False
+Baseline CNN,batch_4/000042.JPG,paper,paper,0.9975672,True
+Baseline CNN,batch_4/000050.JPG,metal,paper,0.9501603,False
+Baseline CNN,batch_4/000051.JPG,metal,paper,0.8753834,False
+Baseline CNN,batch_4/000061.JPG,plastic,paper,0.98626035,False
+Baseline CNN,batch_4/000062.JPG,plastic,cardboard,0.90323937,False
+Baseline CNN,batch_4/000069.JPG,metal,paper,0.94789004,False
+Baseline CNN,batch_4/000070.JPG,metal,paper,0.9998084,False
+Baseline CNN,batch_4/000074.JPG,plastic,paper,0.9979431,False
+Baseline CNN,batch_4/000081.JPG,cardboard,cardboard,0.94104874,True
+Baseline CNN,batch_4/000095.JPG,plastic,metal,0.85407645,False
+Baseline CNN,batch_5/000088.JPG,plastic,paper,0.99955004,False
+Baseline CNN,batch_5/000090.JPG,plastic,paper,0.9948159,False
+Baseline CNN,batch_5/000095.JPG,plastic,metal,0.9234353,False
+Baseline CNN,batch_5/000096.JPG,plastic,metal,0.9940514,False
+Baseline CNN,batch_5/000101.JPG,glass,cardboard,0.58288056,False
+Baseline CNN,batch_5/000117.JPG,paper,paper,0.6158952,True
+Baseline CNN,batch_5/000007.JPG,metal,metal,0.64966804,True
+Baseline CNN,batch_5/000008.JPG,plastic,paper,0.8745992,False
+Baseline CNN,batch_5/000013.JPG,metal,paper,0.881441,False
+Baseline CNN,batch_5/000025.JPG,plastic,paper,0.95765615,False
+Baseline CNN,batch_5/000026.JPG,plastic,paper,0.76527953,False
+Baseline CNN,batch_5/000046.JPG,metal,paper,0.8568861,False
+Baseline CNN,batch_5/000048.JPG,plastic,paper,0.9772595,False
+Baseline CNN,batch_5/000052.JPG,plastic,paper,0.9244675,False
+Baseline CNN,batch_6/000052.JPG,plastic,paper,0.7985362,False
+Baseline CNN,batch_6/000098.JPG,metal,metal,0.9287035,True
+Baseline CNN,batch_6/000091.JPG,metal,paper,0.9036723,False
+Baseline CNN,batch_6/000090.JPG,plastic,metal,0.77281773,False
+Baseline CNN,batch_6/000088.JPG,metal,metal,0.48266685,True
+Baseline CNN,batch_6/000086.JPG,metal,metal,0.76787496,True
+Baseline CNN,batch_6/000085.JPG,plastic,trash,0.23130937,False
+Baseline CNN,batch_6/000075.JPG,cardboard,cardboard,0.66448486,True
+Baseline CNN,batch_6/000071.JPG,plastic,paper,0.97392344,False
+Baseline CNN,batch_6/000060.JPG,plastic,metal,0.24599677,False
+Baseline CNN,batch_6/000053.JPG,metal,metal,0.9920845,True
+Baseline CNN,batch_6/000000.JPG,plastic,paper,0.6037546,False
+Baseline CNN,batch_6/000051.JPG,plastic,paper,0.9673702,False
+Baseline CNN,batch_6/000040.JPG,metal,metal,0.32616255,True
+Baseline CNN,batch_6/000028.JPG,metal,paper,0.98627067,False
+Baseline CNN,batch_6/000027.JPG,plastic,paper,0.9379316,False
+Baseline CNN,batch_6/000025.JPG,cardboard,cardboard,0.518451,True
+Baseline CNN,batch_6/000021.JPG,plastic,paper,0.5214721,False
+Baseline CNN,batch_6/000010.JPG,plastic,trash,0.24993594,False
+Baseline CNN,batch_6/000009.JPG,cardboard,metal,0.490014,False
+Baseline CNN,batch_7/000003.JPG,metal,paper,0.9099461,False
+Baseline CNN,batch_7/000011.JPG,metal,metal,0.89800847,True
+Baseline CNN,batch_7/000014.JPG,metal,paper,0.67506075,False
+Baseline CNN,batch_7/000016.JPG,plastic,paper,0.7744408,False
+Baseline CNN,batch_7/000017.JPG,plastic,paper,0.96405953,False
+Baseline CNN,batch_7/000030.JPG,plastic,metal,0.74630535,False
+Baseline CNN,batch_7/000034.JPG,metal,metal,0.7687752,True
+Baseline CNN,batch_7/000057.JPG,plastic,paper,0.45921174,False
+Baseline CNN,batch_7/000082.JPG,plastic,paper,0.9824317,False
+Baseline CNN,batch_7/000088.JPG,plastic,paper,0.58639413,False
+Baseline CNN,batch_7/000089.JPG,plastic,metal,0.9670623,False
+Baseline CNN,batch_7/000093.JPG,plastic,metal,0.9773752,False
+Baseline CNN,batch_7/000095.JPG,metal,metal,0.31443217,True
+Baseline CNN,batch_7/000111.JPG,plastic,metal,0.98658633,False
+Baseline CNN,batch_7/000118.JPG,metal,metal,0.73680216,True
+Baseline CNN,batch_7/000119.JPG,glass,paper,0.9945505,False
+Baseline CNN,batch_7/000126.JPG,plastic,paper,0.97185475,False
+Baseline CNN,batch_7/000135.JPG,plastic,paper,0.99634105,False
+Baseline CNN,batch_8/000018.jpg,metal,paper,0.90789074,False
+Baseline CNN,batch_8/000022.jpg,plastic,paper,0.66514397,False
+Baseline CNN,batch_8/000039.jpg,glass,paper,0.9980551,False
+Baseline CNN,batch_8/000041.jpg,plastic,paper,0.9935309,False
+Baseline CNN,batch_8/000043.jpg,plastic,paper,0.9718152,False
+Baseline CNN,batch_8/000045.jpg,plastic,paper,0.51662713,False
+Baseline CNN,batch_8/000081.jpg,paper,paper,0.59593105,True
+Baseline CNN,batch_8/000087.jpg,metal,paper,0.7356041,False
+Baseline CNN,batch_9/000005.jpg,plastic,paper,0.9764603,False
+Baseline CNN,batch_9/000037.jpg,plastic,paper,0.9935096,False
+Baseline CNN,batch_9/000077.jpg,plastic,paper,0.99000365,False
+Baseline CNN,batch_9/000083.jpg,metal,paper,0.997832,False
+Baseline CNN,batch_9/000091.jpg,plastic,paper,0.98257655,False
+Baseline CNN,batch_9/000092.jpg,plastic,paper,0.99032307,False
+MobileNetV2,batch_1/000006.jpg,glass,glass,0.9110878,True
+MobileNetV2,batch_1/000026.jpg,metal,trash,0.41928726,False
+MobileNetV2,batch_1/000005.jpg,plastic,plastic,0.605084,True
+MobileNetV2,batch_1/000056.jpg,plastic,plastic,0.77611285,True
+MobileNetV2,batch_1/000011.jpg,metal,metal,0.64480084,True
+MobileNetV2,batch_1/000027.jpg,metal,glass,0.48057353,False
+MobileNetV2,batch_1/000030.jpg,metal,trash,0.45642164,False
+MobileNetV2,batch_1/000031.jpg,metal,metal,0.44382855,True
+MobileNetV2,batch_1/000000.jpg,plastic,trash,0.58740205,False
+MobileNetV2,batch_1/000013.jpg,glass,paper,0.40838665,False
+MobileNetV2,batch_1/000016.jpg,glass,cardboard,0.92915916,False
+MobileNetV2,batch_1/000017.jpg,glass,plastic,0.76907164,False
+MobileNetV2,batch_1/000029.jpg,metal,plastic,0.54953545,False
+MobileNetV2,batch_1/000069.JPG,metal,trash,0.53093874,False
+MobileNetV2,batch_1/000070.JPG,metal,trash,0.9885521,False
+MobileNetV2,batch_1/000073.JPG,metal,plastic,0.6673579,False
+MobileNetV2,batch_1/000122.JPG,metal,paper,0.8366546,False
+MobileNetV2,batch_1/000004.jpg,metal,trash,0.6987212,False
+MobileNetV2,batch_10/000000.jpg,plastic,cardboard,0.764544,False
+MobileNetV2,batch_10/000012.jpg,plastic,metal,0.4187459,False
+MobileNetV2,batch_10/000018.jpg,metal,metal,0.8360968,True
+MobileNetV2,batch_10/000019.jpg,paper,metal,0.5406974,False
+MobileNetV2,batch_10/000023.jpg,plastic,paper,0.4522819,False
+MobileNetV2,batch_10/000025.jpg,metal,paper,0.5487488,False
+MobileNetV2,batch_10/000030.jpg,cardboard,trash,0.97678053,False
+MobileNetV2,batch_10/000039.jpg,plastic,plastic,0.6172117,True
+MobileNetV2,batch_10/000045.jpg,plastic,paper,0.60531455,False
+MobileNetV2,batch_10/000061.jpg,metal,metal,0.380371,True
+MobileNetV2,batch_10/000064.jpg,trash,paper,0.7489601,False
+MobileNetV2,batch_11/000021.jpg,plastic,paper,0.6614036,False
+MobileNetV2,batch_11/000023.jpg,plastic,plastic,0.59393406,True
+MobileNetV2,batch_11/000024.jpg,plastic,metal,0.62675273,False
+MobileNetV2,batch_11/000034.jpg,plastic,paper,0.62845564,False
+MobileNetV2,batch_11/000036.jpg,plastic,plastic,0.44012985,True
+MobileNetV2,batch_11/000037.jpg,paper,paper,0.9410589,True
+MobileNetV2,batch_11/000041.jpg,metal,metal,0.85451716,True
+MobileNetV2,batch_11/000057.jpg,plastic,paper,0.5804793,False
+MobileNetV2,batch_11/000085.jpg,plastic,plastic,0.8512218,True
+MobileNetV2,batch_11/000091.jpg,trash,paper,0.69743717,False
+MobileNetV2,batch_11/000093.jpg,plastic,metal,0.5715088,False
+MobileNetV2,batch_12/000002.jpg,plastic,metal,0.524259,False
+MobileNetV2,batch_12/000003.jpg,trash,paper,0.7748478,False
+MobileNetV2,batch_12/000006.jpg,plastic,paper,0.6701252,False
+MobileNetV2,batch_12/000008.jpg,metal,trash,0.9854124,False
+MobileNetV2,batch_12/000012.jpg,plastic,trash,0.55214643,False
+MobileNetV2,batch_12/000014.jpg,plastic,trash,0.62530464,False
+MobileNetV2,batch_12/000018.jpg,metal,paper,0.43213958,False
+MobileNetV2,batch_12/000022.jpg,plastic,paper,0.8824271,False
+MobileNetV2,batch_12/000042.jpg,plastic,cardboard,0.725488,False
+MobileNetV2,batch_12/000044.jpg,metal,plastic,0.9216941,False
+MobileNetV2,batch_12/000045.jpg,plastic,trash,0.407825,False
+MobileNetV2,batch_12/000052.jpg,plastic,trash,0.5837601,False
+MobileNetV2,batch_12/000053.jpg,metal,trash,0.55192024,False
+MobileNetV2,batch_12/000054.jpg,plastic,cardboard,0.472556,False
+MobileNetV2,batch_12/000068.jpg,glass,trash,0.49711683,False
+MobileNetV2,batch_12/000072.jpg,plastic,metal,0.37106374,False
+MobileNetV2,batch_12/000076.jpg,metal,plastic,0.8628364,False
+MobileNetV2,batch_12/000080.jpg,paper,paper,0.95861983,True
+MobileNetV2,batch_12/000098.jpg,paper,paper,0.7162034,True
+MobileNetV2,batch_13/000012.jpg,plastic,plastic,0.681045,True
+MobileNetV2,batch_13/000017.jpg,plastic,metal,0.7687558,False
+MobileNetV2,batch_13/000033.jpg,metal,trash,0.5674818,False
+MobileNetV2,batch_13/000037.jpg,metal,trash,0.5875626,False
+MobileNetV2,batch_13/000042.jpg,plastic,plastic,0.9869543,True
+MobileNetV2,batch_13/000066.jpg,metal,metal,0.642241,True
+MobileNetV2,batch_13/000067.jpg,glass,plastic,0.93890643,False
+MobileNetV2,batch_13/000073.jpg,plastic,glass,0.6829513,False
+MobileNetV2,batch_13/000077.jpg,metal,glass,0.48596644,False
+MobileNetV2,batch_13/000079.jpg,metal,metal,0.6535875,True
+MobileNetV2,batch_13/000081.jpg,metal,plastic,0.69585824,False
+MobileNetV2,batch_13/000082.jpg,metal,metal,0.9006156,True
+MobileNetV2,batch_13/000086.jpg,plastic,plastic,0.97855157,True
+MobileNetV2,batch_13/000088.jpg,metal,metal,0.69504404,True
+MobileNetV2,batch_13/000093.jpg,plastic,plastic,0.99591357,True
+MobileNetV2,batch_14/000001.jpg,plastic,plastic,0.8551536,True
+MobileNetV2,batch_14/000008.jpg,metal,plastic,0.85694134,False
+MobileNetV2,batch_14/000011.jpg,trash,plastic,0.70165,False
+MobileNetV2,batch_14/000024.jpg,metal,plastic,0.4572842,False
+MobileNetV2,batch_14/000029.jpg,plastic,metal,0.9760696,False
+MobileNetV2,batch_14/000030.jpg,plastic,metal,0.874215,False
+MobileNetV2,batch_14/000031.jpg,plastic,plastic,0.41244394,True
+MobileNetV2,batch_14/000033.jpg,plastic,metal,0.5506142,False
+MobileNetV2,batch_14/000038.jpg,glass,metal,0.9281406,False
+MobileNetV2,batch_14/000039.jpg,glass,metal,0.73140204,False
+MobileNetV2,batch_14/000040.jpg,metal,plastic,0.38641155,False
+MobileNetV2,batch_14/000044.jpg,metal,metal,0.4930787,True
+MobileNetV2,batch_14/000049.jpg,glass,trash,0.71424794,False
+MobileNetV2,batch_14/000051.jpg,plastic,trash,0.43174672,False
+MobileNetV2,batch_14/000056.jpg,plastic,plastic,0.5927882,True
+MobileNetV2,batch_14/000061.jpg,paper,paper,0.92071325,True
+MobileNetV2,batch_14/000066.jpg,plastic,paper,0.6616034,False
+MobileNetV2,batch_14/000072.jpg,paper,plastic,0.4892953,False
+MobileNetV2,batch_14/000075.jpg,metal,plastic,0.47364813,False
+MobileNetV2,batch_14/000078.jpg,plastic,plastic,0.9436011,True
+MobileNetV2,batch_14/000091.jpg,plastic,plastic,0.8968047,True
+MobileNetV2,batch_14/000095.jpg,paper,metal,0.6271447,False
+MobileNetV2,batch_14/000096.jpg,glass,paper,0.97094953,False
+MobileNetV2,batch_15/000001.jpg,plastic,cardboard,0.4701552,False
+MobileNetV2,batch_15/000040.jpg,plastic,metal,0.42903775,False
+MobileNetV2,batch_15/000042.jpg,plastic,trash,0.6635392,False
+MobileNetV2,batch_15/000044.jpg,metal,glass,0.82177514,False
+MobileNetV2,batch_15/000050.jpg,glass,trash,0.60261464,False
+MobileNetV2,batch_15/000054.jpg,plastic,plastic,0.8536818,True
+MobileNetV2,batch_15/000067.jpg,metal,metal,0.61351836,True
+MobileNetV2,batch_15/000068.jpg,metal,metal,0.63554114,True
+MobileNetV2,batch_15/000082.jpg,paper,paper,0.9215337,True
+MobileNetV2,batch_2/000018.JPG,plastic,trash,0.6223981,False
+MobileNetV2,batch_2/000019.JPG,plastic,plastic,0.601864,True
+MobileNetV2,batch_2/000040.JPG,plastic,paper,0.7072436,False
+MobileNetV2,batch_2/000046.JPG,metal,paper,0.44662213,False
+MobileNetV2,batch_2/000062.JPG,metal,plastic,0.6783575,False
+MobileNetV2,batch_2/000063.JPG,metal,plastic,0.5990378,False
+MobileNetV2,batch_2/000064.JPG,paper,paper,0.5066869,True
+MobileNetV2,batch_2/000072.JPG,plastic,plastic,0.41526043,True
+MobileNetV2,batch_2/000093.JPG,plastic,trash,0.53434986,False
+MobileNetV2,batch_3/IMG_4977.JPG,metal,trash,0.45481816,False
+MobileNetV2,batch_3/IMG_4998.JPG,metal,plastic,0.7570486,False
+MobileNetV2,batch_3/IMG_5042.JPG,glass,metal,0.3649811,False
+MobileNetV2,batch_3/IMG_5043.JPG,plastic,plastic,0.5628139,True
+MobileNetV2,batch_3/IMG_5056.JPG,plastic,cardboard,0.3916749,False
+MobileNetV2,batch_3/IMG_5057.JPG,metal,metal,0.48143914,True
+MobileNetV2,batch_3/IMG_5058.JPG,metal,trash,0.35706955,False
+MobileNetV2,batch_3/IMG_4915.JPG,plastic,plastic,0.48824856,True
+MobileNetV2,batch_3/IMG_4917.JPG,metal,cardboard,0.9691719,False
+MobileNetV2,batch_3/IMG_4926.JPG,metal,plastic,0.5220404,False
+MobileNetV2,batch_3/IMG_4963.JPG,plastic,trash,0.5528326,False
+MobileNetV2,batch_3/IMG_4971.JPG,plastic,plastic,0.7819399,True
+MobileNetV2,batch_4/000000.JPG,plastic,cardboard,0.45068341,False
+MobileNetV2,batch_4/000003.JPG,plastic,cardboard,0.56955403,False
+MobileNetV2,batch_4/000013.JPG,plastic,plastic,0.9288706,True
+MobileNetV2,batch_4/000023.JPG,plastic,trash,0.43613735,False
+MobileNetV2,batch_4/000039.JPG,plastic,trash,0.65803546,False
+MobileNetV2,batch_4/000040.JPG,plastic,cardboard,0.834356,False
+MobileNetV2,batch_4/000042.JPG,paper,paper,0.82875127,True
+MobileNetV2,batch_4/000050.JPG,metal,cardboard,0.9757663,False
+MobileNetV2,batch_4/000051.JPG,metal,paper,0.306669,False
+MobileNetV2,batch_4/000061.JPG,plastic,paper,0.7062717,False
+MobileNetV2,batch_4/000062.JPG,plastic,plastic,0.5043139,True
+MobileNetV2,batch_4/000069.JPG,metal,plastic,0.40540603,False
+MobileNetV2,batch_4/000070.JPG,metal,plastic,0.8603405,False
+MobileNetV2,batch_4/000074.JPG,plastic,paper,0.39588714,False
+MobileNetV2,batch_4/000081.JPG,cardboard,cardboard,0.89842135,True
+MobileNetV2,batch_4/000095.JPG,plastic,paper,0.6827115,False
+MobileNetV2,batch_5/000088.JPG,plastic,cardboard,0.29946515,False
+MobileNetV2,batch_5/000090.JPG,plastic,trash,0.7304296,False
+MobileNetV2,batch_5/000095.JPG,plastic,metal,0.8197056,False
+MobileNetV2,batch_5/000096.JPG,plastic,plastic,0.76503104,True
+MobileNetV2,batch_5/000101.JPG,glass,metal,0.4697213,False
+MobileNetV2,batch_5/000117.JPG,paper,trash,0.49842307,False
+MobileNetV2,batch_5/000007.JPG,metal,cardboard,0.4896912,False
+MobileNetV2,batch_5/000008.JPG,plastic,trash,0.5583885,False
+MobileNetV2,batch_5/000013.JPG,metal,metal,0.8418602,True
+MobileNetV2,batch_5/000025.JPG,plastic,paper,0.42896324,False
+MobileNetV2,batch_5/000026.JPG,plastic,trash,0.9099995,False
+MobileNetV2,batch_5/000046.JPG,metal,trash,0.6002738,False
+MobileNetV2,batch_5/000048.JPG,plastic,trash,0.479399,False
+MobileNetV2,batch_5/000052.JPG,plastic,trash,0.5285301,False
+MobileNetV2,batch_6/000052.JPG,plastic,trash,0.72574425,False
+MobileNetV2,batch_6/000098.JPG,metal,plastic,0.7013796,False
+MobileNetV2,batch_6/000091.JPG,metal,plastic,0.49053118,False
+MobileNetV2,batch_6/000090.JPG,plastic,trash,0.37168074,False
+MobileNetV2,batch_6/000088.JPG,metal,glass,0.4829999,False
+MobileNetV2,batch_6/000086.JPG,metal,trash,0.4362062,False
+MobileNetV2,batch_6/000085.JPG,plastic,trash,0.52855116,False
+MobileNetV2,batch_6/000075.JPG,cardboard,cardboard,0.99877053,True
+MobileNetV2,batch_6/000071.JPG,plastic,trash,0.5411748,False
+MobileNetV2,batch_6/000060.JPG,plastic,paper,0.41623488,False
+MobileNetV2,batch_6/000053.JPG,metal,metal,0.5452853,True
+MobileNetV2,batch_6/000000.JPG,plastic,cardboard,0.91758764,False
+MobileNetV2,batch_6/000051.JPG,plastic,plastic,0.9869919,True
+MobileNetV2,batch_6/000040.JPG,metal,metal,0.8304133,True
+MobileNetV2,batch_6/000028.JPG,metal,trash,0.59938174,False
+MobileNetV2,batch_6/000027.JPG,plastic,metal,0.7249563,False
+MobileNetV2,batch_6/000025.JPG,cardboard,cardboard,0.66845024,True
+MobileNetV2,batch_6/000021.JPG,plastic,plastic,0.9417205,True
+MobileNetV2,batch_6/000010.JPG,plastic,plastic,0.8292597,True
+MobileNetV2,batch_6/000009.JPG,cardboard,cardboard,0.9998338,True
+MobileNetV2,batch_7/000003.JPG,metal,plastic,0.38621214,False
+MobileNetV2,batch_7/000011.JPG,metal,trash,0.8041805,False
+MobileNetV2,batch_7/000014.JPG,metal,paper,0.6912026,False
+MobileNetV2,batch_7/000016.JPG,plastic,metal,0.40553075,False
+MobileNetV2,batch_7/000017.JPG,plastic,plastic,0.4991673,True
+MobileNetV2,batch_7/000030.JPG,plastic,plastic,0.47565058,True
+MobileNetV2,batch_7/000034.JPG,metal,cardboard,0.95216817,False
+MobileNetV2,batch_7/000057.JPG,plastic,cardboard,0.3954054,False
+MobileNetV2,batch_7/000082.JPG,plastic,metal,0.8230616,False
+MobileNetV2,batch_7/000088.JPG,plastic,metal,0.5204171,False
+MobileNetV2,batch_7/000089.JPG,plastic,cardboard,0.44649252,False
+MobileNetV2,batch_7/000093.JPG,plastic,metal,0.85295147,False
+MobileNetV2,batch_7/000095.JPG,metal,metal,0.4772849,True
+MobileNetV2,batch_7/000111.JPG,plastic,cardboard,0.4283537,False
+MobileNetV2,batch_7/000118.JPG,metal,metal,0.86137664,True
+MobileNetV2,batch_7/000119.JPG,glass,paper,0.49968952,False
+MobileNetV2,batch_7/000126.JPG,plastic,trash,0.61087054,False
+MobileNetV2,batch_7/000135.JPG,plastic,cardboard,0.56752175,False
+MobileNetV2,batch_8/000018.jpg,metal,cardboard,0.35510808,False
+MobileNetV2,batch_8/000022.jpg,plastic,metal,0.7537861,False
+MobileNetV2,batch_8/000039.jpg,glass,plastic,0.78680044,False
+MobileNetV2,batch_8/000041.jpg,plastic,plastic,0.9168585,True
+MobileNetV2,batch_8/000043.jpg,plastic,paper,0.7591387,False
+MobileNetV2,batch_8/000045.jpg,plastic,plastic,0.516724,True
+MobileNetV2,batch_8/000081.jpg,paper,trash,0.82045937,False
+MobileNetV2,batch_8/000087.jpg,metal,plastic,0.4463178,False
+MobileNetV2,batch_9/000005.jpg,plastic,trash,0.52920705,False
+MobileNetV2,batch_9/000037.jpg,plastic,plastic,0.8472022,True
+MobileNetV2,batch_9/000077.jpg,plastic,trash,0.52881986,False
+MobileNetV2,batch_9/000083.jpg,metal,paper,0.3986608,False
+MobileNetV2,batch_9/000091.jpg,plastic,metal,0.53505594,False
+MobileNetV2,batch_9/000092.jpg,plastic,plastic,0.6801792,True
+ResNet50,batch_1/000006.jpg,glass,glass,0.9854798,True
+ResNet50,batch_1/000026.jpg,metal,metal,0.8649365,True
+ResNet50,batch_1/000005.jpg,plastic,cardboard,0.5890379,False
+ResNet50,batch_1/000056.jpg,plastic,plastic,0.959,True
+ResNet50,batch_1/000011.jpg,metal,metal,0.9976382,True
+ResNet50,batch_1/000027.jpg,metal,cardboard,0.36165738,False
+ResNet50,batch_1/000030.jpg,metal,metal,0.990931,True
+ResNet50,batch_1/000031.jpg,metal,metal,0.9962691,True
+ResNet50,batch_1/000000.jpg,plastic,metal,0.4129331,False
+ResNet50,batch_1/000013.jpg,glass,metal,0.99774724,False
+ResNet50,batch_1/000016.jpg,glass,cardboard,0.88309634,False
+ResNet50,batch_1/000017.jpg,glass,trash,0.56049734,False
+ResNet50,batch_1/000029.jpg,metal,metal,0.9558176,True
+ResNet50,batch_1/000069.JPG,metal,metal,0.83254147,True
+ResNet50,batch_1/000070.JPG,metal,metal,0.6151098,True
+ResNet50,batch_1/000073.JPG,metal,trash,0.41680697,False
+ResNet50,batch_1/000122.JPG,metal,metal,0.95763665,True
+ResNet50,batch_1/000004.jpg,metal,metal,0.38341177,True
+ResNet50,batch_10/000000.jpg,plastic,metal,0.50824046,False
+ResNet50,batch_10/000012.jpg,plastic,metal,0.8806039,False
+ResNet50,batch_10/000018.jpg,metal,trash,0.6050383,False
+ResNet50,batch_10/000019.jpg,paper,metal,0.34563953,False
+ResNet50,batch_10/000023.jpg,plastic,cardboard,0.8601984,False
+ResNet50,batch_10/000025.jpg,metal,metal,0.47669014,True
+ResNet50,batch_10/000030.jpg,cardboard,cardboard,0.30785954,True
+ResNet50,batch_10/000039.jpg,plastic,plastic,0.7278783,True
+ResNet50,batch_10/000045.jpg,plastic,metal,0.924511,False
+ResNet50,batch_10/000061.jpg,metal,cardboard,0.76930594,False
+ResNet50,batch_10/000064.jpg,trash,paper,0.49846247,False
+ResNet50,batch_11/000021.jpg,plastic,metal,0.9193807,False
+ResNet50,batch_11/000023.jpg,plastic,metal,0.86244524,False
+ResNet50,batch_11/000024.jpg,plastic,metal,0.9675373,False
+ResNet50,batch_11/000034.jpg,plastic,metal,0.9901653,False
+ResNet50,batch_11/000036.jpg,plastic,metal,0.9682541,False
+ResNet50,batch_11/000037.jpg,paper,metal,0.84697026,False
+ResNet50,batch_11/000041.jpg,metal,metal,0.8963884,True
+ResNet50,batch_11/000057.jpg,plastic,metal,0.97704816,False
+ResNet50,batch_11/000085.jpg,plastic,plastic,0.35243118,True
+ResNet50,batch_11/000091.jpg,trash,metal,0.5460293,False
+ResNet50,batch_11/000093.jpg,plastic,paper,0.7394206,False
+ResNet50,batch_12/000002.jpg,plastic,metal,0.95744735,False
+ResNet50,batch_12/000003.jpg,trash,cardboard,0.40495583,False
+ResNet50,batch_12/000006.jpg,plastic,metal,0.85138166,False
+ResNet50,batch_12/000008.jpg,metal,metal,0.7761423,True
+ResNet50,batch_12/000012.jpg,plastic,metal,0.44992414,False
+ResNet50,batch_12/000014.jpg,plastic,metal,0.99999774,False
+ResNet50,batch_12/000018.jpg,metal,glass,0.53371274,False
+ResNet50,batch_12/000022.jpg,plastic,metal,0.5904071,False
+ResNet50,batch_12/000042.jpg,plastic,metal,0.6987228,False
+ResNet50,batch_12/000044.jpg,metal,trash,0.8926801,False
+ResNet50,batch_12/000045.jpg,plastic,metal,0.85016924,False
+ResNet50,batch_12/000052.jpg,plastic,trash,0.9728485,False
+ResNet50,batch_12/000053.jpg,metal,metal,0.88194674,True
+ResNet50,batch_12/000054.jpg,plastic,cardboard,0.95968044,False
+ResNet50,batch_12/000068.jpg,glass,paper,0.5077422,False
+ResNet50,batch_12/000072.jpg,plastic,metal,0.3894218,False
+ResNet50,batch_12/000076.jpg,metal,metal,0.9861335,True
+ResNet50,batch_12/000080.jpg,paper,cardboard,0.9033351,False
+ResNet50,batch_12/000098.jpg,paper,cardboard,0.71712863,False
+ResNet50,batch_13/000012.jpg,plastic,metal,0.9413801,False
+ResNet50,batch_13/000017.jpg,plastic,metal,0.9691292,False
+ResNet50,batch_13/000033.jpg,metal,paper,0.8189814,False
+ResNet50,batch_13/000037.jpg,metal,metal,0.9649119,True
+ResNet50,batch_13/000042.jpg,plastic,metal,0.8908803,False
+ResNet50,batch_13/000066.jpg,metal,metal,0.99988866,True
+ResNet50,batch_13/000067.jpg,glass,metal,0.99668187,False
+ResNet50,batch_13/000073.jpg,plastic,metal,0.8003495,False
+ResNet50,batch_13/000077.jpg,metal,metal,0.99389887,True
+ResNet50,batch_13/000079.jpg,metal,metal,0.9090832,True
+ResNet50,batch_13/000081.jpg,metal,metal,0.7129303,True
+ResNet50,batch_13/000082.jpg,metal,metal,0.99701047,True
+ResNet50,batch_13/000086.jpg,plastic,plastic,0.49860236,True
+ResNet50,batch_13/000088.jpg,metal,metal,0.851636,True
+ResNet50,batch_13/000093.jpg,plastic,plastic,0.94890296,True
+ResNet50,batch_14/000001.jpg,plastic,paper,0.43933675,False
+ResNet50,batch_14/000008.jpg,metal,metal,0.9931352,True
+ResNet50,batch_14/000011.jpg,trash,paper,0.7389401,False
+ResNet50,batch_14/000024.jpg,metal,metal,0.64753973,True
+ResNet50,batch_14/000029.jpg,plastic,metal,0.9844594,False
+ResNet50,batch_14/000030.jpg,plastic,metal,0.9588611,False
+ResNet50,batch_14/000031.jpg,plastic,glass,0.84658384,False
+ResNet50,batch_14/000033.jpg,plastic,metal,0.91393566,False
+ResNet50,batch_14/000038.jpg,glass,metal,0.9053391,False
+ResNet50,batch_14/000039.jpg,glass,metal,0.8607709,False
+ResNet50,batch_14/000040.jpg,metal,metal,0.99541324,True
+ResNet50,batch_14/000044.jpg,metal,metal,0.8952604,True
+ResNet50,batch_14/000049.jpg,glass,metal,0.7418701,False
+ResNet50,batch_14/000051.jpg,plastic,trash,0.5439324,False
+ResNet50,batch_14/000056.jpg,plastic,trash,0.88806283,False
+ResNet50,batch_14/000061.jpg,paper,metal,0.8502864,False
+ResNet50,batch_14/000066.jpg,plastic,metal,0.5410036,False
+ResNet50,batch_14/000072.jpg,paper,cardboard,0.7620258,False
+ResNet50,batch_14/000075.jpg,metal,metal,0.9997023,True
+ResNet50,batch_14/000078.jpg,plastic,paper,0.46697077,False
+ResNet50,batch_14/000091.jpg,plastic,cardboard,0.99952066,False
+ResNet50,batch_14/000095.jpg,paper,metal,0.71355796,False
+ResNet50,batch_14/000096.jpg,glass,paper,0.9740724,False
+ResNet50,batch_15/000001.jpg,plastic,metal,0.9342671,False
+ResNet50,batch_15/000040.jpg,plastic,metal,0.83626664,False
+ResNet50,batch_15/000042.jpg,plastic,cardboard,0.9996201,False
+ResNet50,batch_15/000044.jpg,metal,cardboard,0.4691378,False
+ResNet50,batch_15/000050.jpg,glass,plastic,0.37687567,False
+ResNet50,batch_15/000054.jpg,plastic,metal,0.9227651,False
+ResNet50,batch_15/000067.jpg,metal,metal,0.9867884,True
+ResNet50,batch_15/000068.jpg,metal,metal,0.95269054,True
+ResNet50,batch_15/000082.jpg,paper,metal,0.621901,False
+ResNet50,batch_2/000018.JPG,plastic,cardboard,0.7624577,False
+ResNet50,batch_2/000019.JPG,plastic,metal,0.39598522,False
+ResNet50,batch_2/000040.JPG,plastic,metal,0.7067869,False
+ResNet50,batch_2/000046.JPG,metal,metal,0.9793661,True
+ResNet50,batch_2/000062.JPG,metal,metal,0.93911487,True
+ResNet50,batch_2/000063.JPG,metal,metal,0.64229465,True
+ResNet50,batch_2/000064.JPG,paper,metal,0.4383721,False
+ResNet50,batch_2/000072.JPG,plastic,metal,0.96791124,False
+ResNet50,batch_2/000093.JPG,plastic,trash,0.56911635,False
+ResNet50,batch_3/IMG_4977.JPG,metal,metal,0.922279,True
+ResNet50,batch_3/IMG_4998.JPG,metal,glass,0.6195832,False
+ResNet50,batch_3/IMG_5042.JPG,glass,glass,0.72200537,True
+ResNet50,batch_3/IMG_5043.JPG,plastic,glass,0.9531949,False
+ResNet50,batch_3/IMG_5056.JPG,plastic,cardboard,0.9684231,False
+ResNet50,batch_3/IMG_5057.JPG,metal,metal,0.6227542,True
+ResNet50,batch_3/IMG_5058.JPG,metal,metal,0.98822904,True
+ResNet50,batch_3/IMG_4915.JPG,plastic,glass,0.71636456,False
+ResNet50,batch_3/IMG_4917.JPG,metal,cardboard,0.9997601,False
+ResNet50,batch_3/IMG_4926.JPG,metal,metal,0.8706534,True
+ResNet50,batch_3/IMG_4963.JPG,plastic,trash,0.79526496,False
+ResNet50,batch_3/IMG_4971.JPG,plastic,metal,0.49252582,False
+ResNet50,batch_4/000000.JPG,plastic,trash,0.6021248,False
+ResNet50,batch_4/000003.JPG,plastic,cardboard,0.6478803,False
+ResNet50,batch_4/000013.JPG,plastic,metal,0.76945364,False
+ResNet50,batch_4/000023.JPG,plastic,metal,0.4853258,False
+ResNet50,batch_4/000039.JPG,plastic,cardboard,0.68521035,False
+ResNet50,batch_4/000040.JPG,plastic,cardboard,0.49720836,False
+ResNet50,batch_4/000042.JPG,paper,trash,0.48982787,False
+ResNet50,batch_4/000050.JPG,metal,trash,0.58428675,False
+ResNet50,batch_4/000051.JPG,metal,metal,0.5093033,True
+ResNet50,batch_4/000061.JPG,plastic,trash,0.7977064,False
+ResNet50,batch_4/000062.JPG,plastic,cardboard,0.6348643,False
+ResNet50,batch_4/000069.JPG,metal,trash,0.6488253,False
+ResNet50,batch_4/000070.JPG,metal,cardboard,0.3822249,False
+ResNet50,batch_4/000074.JPG,plastic,trash,0.87681156,False
+ResNet50,batch_4/000081.JPG,cardboard,cardboard,0.94885564,True
+ResNet50,batch_4/000095.JPG,plastic,trash,0.86702275,False
+ResNet50,batch_5/000088.JPG,plastic,trash,0.66496813,False
+ResNet50,batch_5/000090.JPG,plastic,trash,0.74555665,False
+ResNet50,batch_5/000095.JPG,plastic,trash,0.7894566,False
+ResNet50,batch_5/000096.JPG,plastic,cardboard,0.73355526,False
+ResNet50,batch_5/000101.JPG,glass,trash,0.7488939,False
+ResNet50,batch_5/000117.JPG,paper,paper,0.8835671,True
+ResNet50,batch_5/000007.JPG,metal,metal,0.89362645,True
+ResNet50,batch_5/000008.JPG,plastic,metal,0.9980161,False
+ResNet50,batch_5/000013.JPG,metal,metal,0.8257833,True
+ResNet50,batch_5/000025.JPG,plastic,metal,0.9969607,False
+ResNet50,batch_5/000026.JPG,plastic,metal,0.8811662,False
+ResNet50,batch_5/000046.JPG,metal,metal,0.9291542,True
+ResNet50,batch_5/000048.JPG,plastic,cardboard,0.59967715,False
+ResNet50,batch_5/000052.JPG,plastic,metal,0.9997323,False
+ResNet50,batch_6/000052.JPG,plastic,trash,0.41545203,False
+ResNet50,batch_6/000098.JPG,metal,metal,0.986672,True
+ResNet50,batch_6/000091.JPG,metal,metal,0.97752964,True
+ResNet50,batch_6/000090.JPG,plastic,glass,0.5287537,False
+ResNet50,batch_6/000088.JPG,metal,cardboard,0.5280225,False
+ResNet50,batch_6/000086.JPG,metal,metal,0.9697861,True
+ResNet50,batch_6/000085.JPG,plastic,metal,0.95133054,False
+ResNet50,batch_6/000075.JPG,cardboard,cardboard,0.9999994,True
+ResNet50,batch_6/000071.JPG,plastic,metal,0.612645,False
+ResNet50,batch_6/000060.JPG,plastic,cardboard,0.96448684,False
+ResNet50,batch_6/000053.JPG,metal,metal,0.99559814,True
+ResNet50,batch_6/000000.JPG,plastic,cardboard,0.8910701,False
+ResNet50,batch_6/000051.JPG,plastic,plastic,0.83354837,True
+ResNet50,batch_6/000040.JPG,metal,cardboard,0.6036394,False
+ResNet50,batch_6/000028.JPG,metal,metal,0.54147685,True
+ResNet50,batch_6/000027.JPG,plastic,cardboard,0.99126595,False
+ResNet50,batch_6/000025.JPG,cardboard,cardboard,0.99241626,True
+ResNet50,batch_6/000021.JPG,plastic,plastic,0.99775994,True
+ResNet50,batch_6/000010.JPG,plastic,plastic,0.6401741,True
+ResNet50,batch_6/000009.JPG,cardboard,cardboard,0.99999774,True
+ResNet50,batch_7/000003.JPG,metal,metal,0.6392774,True
+ResNet50,batch_7/000011.JPG,metal,cardboard,0.75901335,False
+ResNet50,batch_7/000014.JPG,metal,paper,0.42558354,False
+ResNet50,batch_7/000016.JPG,plastic,cardboard,0.6630291,False
+ResNet50,batch_7/000017.JPG,plastic,metal,0.8585357,False
+ResNet50,batch_7/000030.JPG,plastic,glass,0.463064,False
+ResNet50,batch_7/000034.JPG,metal,cardboard,0.9876087,False
+ResNet50,batch_7/000057.JPG,plastic,metal,0.6523476,False
+ResNet50,batch_7/000082.JPG,plastic,trash,0.6683281,False
+ResNet50,batch_7/000088.JPG,plastic,metal,0.9575278,False
+ResNet50,batch_7/000089.JPG,plastic,cardboard,0.7491251,False
+ResNet50,batch_7/000093.JPG,plastic,metal,0.98443997,False
+ResNet50,batch_7/000095.JPG,metal,metal,0.92930156,True
+ResNet50,batch_7/000111.JPG,plastic,paper,0.65369534,False
+ResNet50,batch_7/000118.JPG,metal,metal,0.9640794,True
+ResNet50,batch_7/000119.JPG,glass,metal,0.99157846,False
+ResNet50,batch_7/000126.JPG,plastic,trash,0.5891651,False
+ResNet50,batch_7/000135.JPG,plastic,metal,0.52268684,False
+ResNet50,batch_8/000018.jpg,metal,cardboard,0.8299272,False
+ResNet50,batch_8/000022.jpg,plastic,cardboard,0.9099258,False
+ResNet50,batch_8/000039.jpg,glass,trash,0.78896457,False
+ResNet50,batch_8/000041.jpg,plastic,metal,0.70615304,False
+ResNet50,batch_8/000043.jpg,plastic,metal,0.60901475,False
+ResNet50,batch_8/000045.jpg,plastic,plastic,0.70255965,True
+ResNet50,batch_8/000081.jpg,paper,plastic,0.2774787,False
+ResNet50,batch_8/000087.jpg,metal,cardboard,0.7624922,False
+ResNet50,batch_9/000005.jpg,plastic,metal,0.9931514,False
+ResNet50,batch_9/000037.jpg,plastic,trash,0.7499816,False
+ResNet50,batch_9/000077.jpg,plastic,metal,0.8982248,False
+ResNet50,batch_9/000083.jpg,metal,metal,0.9665236,True
+ResNet50,batch_9/000091.jpg,plastic,metal,0.88710594,False
+ResNet50,batch_9/000092.jpg,plastic,metal,0.8809338,False

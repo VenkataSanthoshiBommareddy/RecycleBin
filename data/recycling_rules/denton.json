@@ -1,0 +1,48 @@
+{
+    "city": "Denton",
+    "state": "Texas",
+    "source": "https://www.cityofdenton.com/360/Recycling-Program",
+    "rules": {
+        "cardboard": {
+            "accepted": [
+                "cardboard box",
+                "boxboard"
+            ],
+            "instruction": "Flatten boxes before recycling."
+        },
+        "glass": {
+            "accepted": [
+                "bottle",
+                "jar"
+            ],
+            "instruction": "Empty containers and remove lids."
+        },
+        "metal": {
+            "accepted": [
+                "aluminum can",
+                "steel can"
+            ],
+            "instruction": "Empty and clean cans."
+        },
+        "paper": {
+            "accepted": [
+                "newspaper",
+                "magazine",
+                "mail"
+            ],
+            "instruction": "Keep paper clean and dry."
+        },
+        "plastic": {
+            "accepted": [
+                "bottle",
+                "tub",
+                "jug"
+            ],
+            "instruction": "Empty and clean containers."
+        },
+        "trash": {
+            "accepted": [],
+            "instruction": "Confirm appropriate disposal using Waste Wizard."
+        }
+    }
+}
